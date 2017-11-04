@@ -63,3 +63,4 @@ MEMBER("name", "John");
 
 `"sayHelloWorld" call _myobjectreference;`
 
+7. Congrats ! Check that all works as expected :)
