@@ -10,7 +10,7 @@ oop.h technicaly is a header file containing preprocessor commands that are used
 oop.h like classic orient object langage permits to use:
 * Class & class extends
 * Functions with different visibility : PRIVATE/PUBLIC/STATIC
-* Variable PRIVATE/PUBLIC/STATIC
+* Variables with different visibility  PRIVATE/PUBLIC/STATIC
 * Type check
 * Object can run in schedule & unschedule environnement
 
