@@ -1,4 +1,4 @@
-MEMBER works as a self refernece of the object and internal accessor; MEMBER checks the encapsulation standard: is there a an existing object variable with the right name, and right type according to the instanciation of this class..
+MEMBER works as a self reference of the object and internal accessor; MEMBER checks the encapsulation standard: is there a an existing object variable with the right name, and right type according to the instanciation of this class..
 
 # Set a variable from internal
 You can set a variable encapsulate by the object through the keyword MEMBER
