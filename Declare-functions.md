@@ -27,7 +27,7 @@ Type should be a type equivalent of the return of typename command like:
 	- CODE for other OOP object
 	- OBJECT for arma object 
 
+# `_NAME_`
 
-
-
+The name of your function. Currently the function name check, is not case sensitive. So the call to "foo" method, and "Foo" method have the same effect.
 
