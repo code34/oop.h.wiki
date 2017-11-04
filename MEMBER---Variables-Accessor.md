@@ -1,6 +1,6 @@
 MEMBER works as a self refernece of the object and internal accessor; MEMBER checks the encapsulation standard: is there a an existing object variable with the right name, and right type according to the instanciation of this class..
 
-# Set a variable
+# Set a variable from internal
 You can set a variable encapsulate by the object through the keyword MEMBER
 
 `private _foo = "foo";`
@@ -36,7 +36,7 @@ In the same way, you can use a foreach:
 
 `{ } foreach MEMBER("foo", nil);`
 
-# Get a variable
+# Get a variable from internal
 You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
 
 `private _yourvariable = MEMBER("foo", nil);`
