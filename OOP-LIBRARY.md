@@ -1,7 +1,6 @@
 You can already use some avalaible objects that are share under the GPL3 license.
 
-Cipher object:
-https://forums.bistudio.com/forums/topic/211453-oo-cipher-cipher-your-string/
+[Cipher Object](https://forums.bistudio.com/forums/topic/211453-oo-cipher-cipher-your-string/):
 
 Bus message object:
 https://forums.bistudio.com/forums/topic/211322-oo-bme2-oriented-object-bus-message-exchanges/
