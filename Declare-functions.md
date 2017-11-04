@@ -4,7 +4,7 @@ To declare a function you have to use a syntax like this:
 
 `};`
 
-_VISIBILITY_
+# `_VISIBILITY_`
 
 - PRIVATE
 	Initializes a private member within a class.
@@ -16,7 +16,7 @@ _VISIBILITY_
 	Initializes a public member within a class.
 	Public members may be accessed by anyone.
 
-_TYPE_
+# `_TYPE_`
 
 Be care of this, _TYPE_ declare the parameter input type for the function call (not the output type). If you dont respect the type in your call, the function will be silently ignore.
 
