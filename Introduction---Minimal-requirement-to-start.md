@@ -7,9 +7,9 @@ This page describe the minimun requirement to create your first class.
 
 Ok then, it's all you should have a ready to use environnement.
 
-Now we will create your first class "OO_PLAYER"
+Now we will create your first class "OO_HELLOWORLD"
 
-1. create a new file oo_player.sqf that will contain the declaration of your class
+1. create a new file oo_helloworld.sqf that will contain the declaration of your class
 2. add this line to reference the oop.h
 `#include "oop.h"`
 3. declare your class like this
@@ -22,6 +22,6 @@ Now we will create your first class "OO_PLAYER"
 
 `ENDCLASS;`
 
-4. Save the file `oo_player.sqf`, and insert this line in your `init.sqf`
+4. Save the file `oo_helloworld.sqf`, and insert this line in your `init.sqf`
 5. Add this line as first line
-`call compile preprocessFileLineNumbers "oo_player.sqf";`
+`call compile preprocessFileLineNumbers "oo_helloworld.sqf";`
