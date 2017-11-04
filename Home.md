@@ -15,8 +15,8 @@ oop.h like classic orient object langage permits to use:
 * Type check
 
 ## 3. Releases
-* Last versions was released by Code34
-* Original version was released in nov 2013 by Naught under GPL 3.0
+* Last versions was released by Code34 - nicolas_boiteux@yahoo.fr
+* Original version was released in nov 2013 by Naught under GPL 3.0 - dylanplecki@gmail.com
 
 
 
