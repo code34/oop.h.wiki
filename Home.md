@@ -1,7 +1,7 @@
 # Welcome to the OOP wiki!
 ***
 
-Welcome to the OOP wiki that describes the OOP langage. You can request or add informations about it
+Welcome to the OOP wiki that describes the OOP (Object oriented programming) langage. You can request or add informations about it
 
 ## 1. What is OOP
 oop.h technicaly is a header file containing preprocessor commands that are used by the Arma preprocessor engine to rewrite on the fly the code before to be send to Arma compiler. oop.h contains a lot of MACRO that permit to extend the native SQF langage to SQF Oriented object langage. As this transformation is done during the precompilation stage there is not overhead of the translation during the execution time.
