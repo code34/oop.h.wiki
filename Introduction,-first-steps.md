@@ -44,8 +44,11 @@ Well, right now we will improve the HELLOWORLD object to do is real job as print
 2. Add this line between class name declaration and constructor function
 
 `PRIVATE VARIABLE("string","name");`
+
 3. Add this new function after constructor function
 
 `PUBLIC FUNCTION("","sayHelloWorld") {`
+
 `hint format ["Hello World from %1", MEMBER("name", nil)],`
+
 `};`
