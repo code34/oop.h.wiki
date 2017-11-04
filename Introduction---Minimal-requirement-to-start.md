@@ -2,20 +2,20 @@ This page describe the minimun requirement to create your first class.
 
 1. First at all, create a new editable mission in your mpmissions folder (for example test.altis)
 2. Your folder must already contains a mission.sqm
-3.Create a file `init.sqf`
-4.Download the last version of oop.h on git, and copy it into the directory
+3. Create a file `init.sqf`
+4. Download the last version of oop.h on git, and copy it into the directory
 
 Ok then, it's all you should have a ready to use environnement. Now you can create your first class
 
-1.create a new file oo_player.sqf that will contain the declaration of your class
-2.add this line to reference the oop.h
+1. create a new file oo_player.sqf that will contain the declaration of your class
+2. add this line to reference the oop.h
 `#include "oop.h"`
-3.declare your class like this
+3. declare your class like this
 `CLASS("OO_PLAYER")
 PUBLIC FUNCTION("","constructor") {};
 PUBLIC FUNCTION("","deconstructor") {};
 ENDCLASS;
 `
-4.Save the file, and insert this line in your init.sqf
-5.Add into your `init.sqf` file a first line:
+4. Save the file, and insert this line in your init.sqf
+5. Add into your `init.sqf` file a first line:
 `call compile preprocessFileLineNumbers "oo_player.sqf";`
