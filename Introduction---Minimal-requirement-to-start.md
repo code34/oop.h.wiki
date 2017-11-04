@@ -5,7 +5,9 @@ This page describe the minimun requirement to create your first class.
 3. Create a file `init.sqf`
 4. Download the last version of oop.h on git, and copy it into the directory
 
-Ok then, it's all you should have a ready to use environnement. Now you can create your first class
+Ok then, it's all you should have a ready to use environnement.
+
+Now we will create your first class "OO_PLAYER"
 
 1. create a new file oo_player.sqf that will contain the declaration of your class
 2. add this line to reference the oop.h
