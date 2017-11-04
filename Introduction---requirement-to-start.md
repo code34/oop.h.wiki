@@ -29,3 +29,8 @@ Now we will create your first class "OO_HELLOWORLD"
 4. Save the file `oo_helloworld.sqf`, and insert this line in your `init.sqf`
 5. Add this line as first line
 `call compile preprocessFileLineNumbers "oo_helloworld.sqf";`
+
+# First Execution
+At this time, your class is ready to use and can be instanciate. You can try it by adding this file at the end of your init.sqf
+
+`_myobjectreference = "new" call OO_HELLOWORLD;`
