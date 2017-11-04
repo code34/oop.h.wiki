@@ -1,7 +1,7 @@
 This page describe the minimun requirement to create your first class.
 
-1.First at all, create a new editable mission in your mpmissions folder (for example test.altis)
-2.Your folder must already contains a mission.sqm
+1. First at all, create a new editable mission in your mpmissions folder (for example test.altis)
+2. Your folder must already contains a mission.sqm
 3.Create a file `init.sqf`
 4.Download the last version of oop.h on git, and copy it into the directory
 
