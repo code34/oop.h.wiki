@@ -6,7 +6,7 @@ Welcome to the OOP.H wiki that describe thet OOP langage. You can request or add
 ## 1. What is OOP
 oop.h is a file containing preprocessor command that will be translate by the Arma preprocessor engine before to be send to Arma compiler. OOP.H contains a lot of MACRO that permits to create a new oriented object langage over SQF procedural langage.
 
-## 2. OOP.H features
+## 2. OOP features
 oop.h like classic orient object langage permits to use:
 * Class
 * Inherit
