@@ -1,3 +1,5 @@
+# Pre requirement
+
 This page describe the minimun requirement to create your first class.
 
 1. First at all, create a new editable mission in your mpmissions folder (for example test.altis)
@@ -6,6 +8,8 @@ This page describe the minimun requirement to create your first class.
 4. Download the last version of oop.h on git, and copy it into the directory
 
 Ok then, it's all you should have a ready to use environnement.
+
+# Create the first class
 
 Now we will create your first class "OO_HELLOWORLD"
 
