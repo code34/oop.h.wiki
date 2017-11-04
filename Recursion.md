@@ -1,12 +1,12 @@
 Object methods can use the reference of their own object via the usage of the special variable `_self`
 
-It permits to transmit the object reference itself to other object.
+It permits to transmit the object reference to an other object.
 
-example with this method that transmit it owns object reference to another foo object.
+example of method of objet A wich transmit it owns object reference to another B object.
 
 `PUBLIC FUNCTION("","transmitObject") {`
 
-`["checkThis", _self] call _anotherfooobject;`
+`["checkThis", _self] call _boject;`
 
 `};`
 
