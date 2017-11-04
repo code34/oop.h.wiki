@@ -24,9 +24,19 @@ but this setter works fine:
 
 `MEMBER("foo", []);`
 
+In other try you can not define a variable value like : 
+
+`MEMBER("foo", nil) = foo;`
+
+But this kind of syntax works nice with array:
+
+`MEMBER("foo", nil) pushback "foo";`
+
+In the same way, you can use a foreach:
+
+`{ } foreach MEMBER("foo", nil);`
+
 # Get a variable
 You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
 
 `private _yourvariable = MEMBER("foo", nil);`
-
-
