@@ -24,7 +24,7 @@ but this setter works fine:
 
 `MEMBER("foo", []);`
 
-In other try you can not define a variable value like : 
+In other try you can not define a variable value like this : 
 
 `MEMBER("foo", nil) = foo;`
 
