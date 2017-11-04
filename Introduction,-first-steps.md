@@ -34,3 +34,16 @@ Now we will create your first class "OO_HELLOWORLD"
 At this time, your class is ready to use and can be instanciate. You can try it by adding this file at the end of your init.sqf
 
 `_myobjectreference = "new" call OO_HELLOWORLD;`
+
+Well you can try to launch the mission to be sure, there is no syntax problem. If all is done correctly, then nothing should be happen :) Normal, you don't ask to your object to do anything ! 
+
+# Evolution 
+Well, right now we will improve the HELLOWORLD object to do is real job as printing a hello world message and a bit more :)
+
+1. Open your `oo_helloworld.sqf`
+2. Add this line between class name declaration and constructor function
+`PRIVATE VARIABLE("string","name");`
+3. Add this new function after constructor function
+`PUBLIC FUNCTION("","sayHelloWorld") {`
+`hint format ["Hello World from %1", MEMBER("name", nil)],`
+`};`
