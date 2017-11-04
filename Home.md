@@ -8,9 +8,8 @@ oop.h is a file containing preprocessor commands that are used by the Arma prepr
 
 ## 2. OOP features
 oop.h like classic orient object langage permits to use:
-* Class
-* Inherit
-* functions with different visibility : PRIVATE/PUBLIC/STATIC
+* Class & class extends
+* Functions with different visibility : PRIVATE/PUBLIC/STATIC
 * Variable PRIVATE/PUBLIC/STATIC
 * Type check
 * Object can run in schedule & unschedule environnement
