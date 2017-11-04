@@ -52,3 +52,14 @@ Well, right now we will improve the HELLOWORLD object to do is real job as print
 `hint format ["Hello World from %1", MEMBER("name", nil)],`
 
 `};`
+
+4. Well at this time, you should understand it missing something concerning the value in format command.In fact, keyword MEMBER works as an accessor and retrive the value of private variable name declare at point 3. But at this time, this variable is not set, only declared.
+
+5. To set the variable name, add this line into the constructor function:
+
+MEMBER("name", "John");
+
+6. save the file, and come back to init.sqf to add this line:
+
+`"sayHelloWorld" call _myobjectreference;`
+
