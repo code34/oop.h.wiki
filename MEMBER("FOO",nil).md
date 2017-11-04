@@ -24,7 +24,7 @@ but this setter works fine:
 
 `MEMBER("foo", []);`
 
-# Get the content of a variable
+# Get a variable
 You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
 
 `private _yourvariable = MEMBER("foo", nil);`
