@@ -13,6 +13,7 @@ Now we will create your first class "OO_PLAYER"
 2. add this line to reference the oop.h
 `#include "oop.h"`
 3. declare your class like this
+
 `
 CLASS("OO_PLAYER")
 
@@ -21,7 +22,9 @@ PUBLIC FUNCTION("","constructor") {};
 PUBLIC FUNCTION("","deconstructor") {};
 
 ENDCLASS;
+
 `
+
 4. Save the file, and insert this line in your init.sqf
 5. Add into your `init.sqf` file a first line:
 `call compile preprocessFileLineNumbers "oo_player.sqf";`
