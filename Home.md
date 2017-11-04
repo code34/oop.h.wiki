@@ -11,8 +11,9 @@ oop.h like classic orient object langage permits to use:
 * Class & class extends
 * Functions with different visibility : PRIVATE/PUBLIC/STATIC
 * Variables with different visibility  PRIVATE/PUBLIC/STATIC
+* Object can run in scheduled environnement
 * Type check
-* Object can run in schedule & unschedule environnement
+
 
 
 
