@@ -1,4 +1,4 @@
-You can already use some avalaible objects that are share under the GPL3 license.
+You can already use the objects avalaible to build new one, or complete your library. Those object are distribute under the GPL licence v3
 
 [Cipher Object](https://forums.bistudio.com/forums/topic/211453-oo-cipher-cipher-your-string/): Cipher / Uncipher string with RS4 like algo.
 [Path Finding](https://forums.bistudio.com/forums/topic/187346-oo_pathfinding-shortest-route-between-two-positions/): A ready to use path finding object implementing  GreedyBestFirst, Dijkstra Algorithm, A* Algorithm
