@@ -1,6 +1,6 @@
 MEMBER works as an accessor.
 
-* Set a variable
+# Set a variable
 You can set a variable encapsulate by the object through the keyword MEMBER
 
 `private _foo = "foo";`
@@ -24,7 +24,7 @@ but this setter works fine:
 
 `MEMBER("foo", []);`
 
-* Get the content of a variable
+# Get the content of a variable
 You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
 
 `private _yourvariable = MEMBER("foo", nil);`
