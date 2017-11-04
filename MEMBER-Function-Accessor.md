@@ -6,4 +6,4 @@ you can call a foo function this way:
 
 `MEMBER("foo", "parameter");`
 
-The parameter type (string, array, scalar, any) is very important cause several function can be declare with the same name but differents type of parameters.
+The parameter type (string, array, scalar, any) transmit to MEMBER is very important cause several function can be declare with the same name but differents type of parameters. In case function, MEMBER will call this function instead anothing according to the type.
