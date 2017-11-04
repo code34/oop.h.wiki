@@ -1,4 +1,4 @@
-MEMBER works as an accessor.
+MEMBER works as an accessor; They check the encapsulation standard: is there a an existing object variable with the right name, and right type according to the instanciation of this class.
 
 # Set a variable
 You can set a variable encapsulate by the object through the keyword MEMBER
