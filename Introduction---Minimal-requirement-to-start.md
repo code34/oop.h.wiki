@@ -14,16 +14,13 @@ Now we will create your first class "OO_PLAYER"
 `#include "oop.h"`
 3. declare your class like this
 
-`
-CLASS("OO_PLAYER")
+`CLASS("OO_PLAYER")`
 
-PUBLIC FUNCTION("","constructor") {};
+`PUBLIC FUNCTION("","constructor") {};`
 
-PUBLIC FUNCTION("","deconstructor") {};
+`PUBLIC FUNCTION("","deconstructor") {};`
 
-ENDCLASS;
-
-`
+`ENDCLASS;`
 
 4. Save the file, and insert this line in your init.sqf
 5. Add into your `init.sqf` file a first line:
