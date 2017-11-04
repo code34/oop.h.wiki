@@ -13,10 +13,10 @@ Ok then, it's all you should have a ready to use environnement.
 
 Now we will create your first class "OO_HELLOWORLD"
 
-1. create a new file oo_helloworld.sqf that will contain the declaration of your class
-2. add this line to reference the oop.h
+1. Create a new file oo_helloworld.sqf that will contain the declaration of your class
+2. Add this line top to reference the oop.h
 `#include "oop.h"`
-3. declare your class like this
+3. Declare after the minimun definition of your class, like this
 
 `CLASS("OO_PLAYER")`
 
