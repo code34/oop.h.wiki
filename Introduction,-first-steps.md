@@ -57,7 +57,11 @@ Well, right now we will improve the HELLOWORLD object to do is real job as print
 
 5. To set the variable name, add this line into the constructor function:
 
-MEMBER("name", "John");
+`PUBLIC FUNCTION("","constructor") {`
+
+`MEMBER("name", "John");`
+
+`};`
 
 6. save the file, and come back to init.sqf to add this line:
 
