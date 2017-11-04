@@ -4,6 +4,7 @@ MEMBER works as an accessor.
 Member permits to set the content of variable local to object (PRIVATE/PUBLIC/STATIC)
 
 `private _foo = "foo";`
+
 `MEMBER("foo", _foo);`
 
 * Get the content of a variable
