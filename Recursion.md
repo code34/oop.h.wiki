@@ -1,4 +1,4 @@
-Object methods can use the reference of object itself by using the special variable `_self`
+Object methods can use the reference of their own object via the usage of the special variable `_self`
 
 It permits to transmit the object reference itself to other object.
 
