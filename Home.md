@@ -19,7 +19,7 @@ Here a global overview of all features that are avalaible with oop langage :)
 * Support for constructors and deconstructors.
 * Completely recursive via the MEMBER macro.
 * Allows for static variables, which are persistent to all classes of the same type.
-* Object can run in scheduled environnement
+* Object can run in a multi thread context
 
 ## 3. Releases
 * Last versions was released by Code34 - nicolas_boiteux@yahoo.fr
