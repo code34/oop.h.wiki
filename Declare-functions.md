@@ -21,11 +21,16 @@ To declare a function you have to use a syntax like this:
 Be care of this, _TYPE_ declare the parameter input type for the function call (not the output type). If you dont respect the type in your call, the function will be silently ignore.
 
 Type should be a type equivalent of the return of typename command like:
-	- ARRAY
-	- STRING
-	- SCALAR for numbers
-	- CODE for other OOP object
-	- OBJECT for arma object 
+
+- ARRAY
+
+- STRING
+
+- SCALAR for numbers
+
+- CODE for other OOP object
+
+- OBJECT for arma object 
 
 # `_NAME_`
 
