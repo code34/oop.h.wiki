@@ -22,6 +22,6 @@ Now we will create your first class "OO_PLAYER"
 
 `ENDCLASS;`
 
-4. Save the file, and insert this line in your init.sqf
-5. Add into your `init.sqf` file a first line:
+4. Save the file `oo_player.sqf`, and insert this line in your `init.sqf`
+5. Add this line as first line
 `call compile preprocessFileLineNumbers "oo_player.sqf";`
