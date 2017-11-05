@@ -1,6 +1,10 @@
-Debug in oop is not a standard way. To improve tracking of differents bugs you have to use entrypoint. Entrypoints are macro command that are process by compilator like `#line` to output the line where errors occured.
+Debug in oop by default is not a standard way cause the compilator alert you on error that happens on code that is transformed. So line or error are not relevant to your object.
 
-Best pratice to set entry point should be to declare them at the begining of functions. As is you will have always significant errors message
+To improve tracking of differents bugs we add a MACRO instruction `DEBUG`, that permits to add entrypoint.
+
+DEBUG is a macro alias of`#line` keyword, wich is process by compilator. The role of this macro is to output the error, the line where error occured, and the object concerned.
+
+Best pratice to setthe entry point should be to declare them at the begining of thefunctions,cause the count of line start where the `DEBUG` keyword is used (line 0).
 
 example:
 
@@ -12,4 +16,4 @@ example:
 
 `};`
 
-will alert you there s missing a coma at end line 0 of OO_FOO object
+will alert you there s missing a coma at end `line 0` of `OO_FOO` object in `sayHelloWorld` function
