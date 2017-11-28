@@ -5,18 +5,18 @@ Pour déclarer une variable, vous devez utiliser cette syntaxe:
 # `_VISIBILITY_`
 
 - PRIVATE
-	Inti
-	Private members may only be accessed by members of its own class.
+	Initialise un membre privée dans la classe
+	Les membres privés ne peuvent être accédés que par des membres de leur propre classe.
 - PROTECTED
-	Initializes a protected member within a class.
-	Protected members may only be accessed by members of its own class or child class.
+	Initialise un membre protégé dans la classe
+	Les membres protégés ne peuvent être accédés que par des membres de leur propre class ou des classes filles.
 - PUBLIC
-	Initializes a public member within a class.
-	Public members may be accessed by anyone.
+	Intialise un membre public dans la classe
+	Les membres publiques peuvent être accédé par tout le monde
 
 # `_TYPE_`
 
-You have to choose your variable type according your need. Type should be a type equivalent of the return of `typename` command like:
+Vous devez choisir un type de variable en fonction de votre besoin. Le type doit être l'équivalent de ce que retourne une commande comme `typename`:
 
 - ARRAY
 
@@ -30,41 +30,34 @@ You have to choose your variable type according your need. Type should be a type
 
 # `_NAME_`
 
-The name of your variable. 
+Le nom de votre variable
 
-# Examples
-
+# Plusieurs exemples de déclaration:
 
 	PUBLIC VARIABLE("object","foo");
 	PUBLIC VARIABLE("string","foo");
 	PUBLIC VARIABLE("scalar","foo");
 	PUBLIC VARIABLE("code","foo");
 	PUBLIC VARIABLE("array","foo");
-
 	PRIVATE VARIABLE("object","foo");
 	PRIVATE VARIABLE("string","foo");
 	PRIVATE VARIABLE("scalar","foo");
 	PRIVATE VARIABLE("code","foo");
 	PRIVATE VARIABLE("array","foo");
 
-# INITIALIZATION
-It's particulary recommanded to initialize all your object variables during the construction of the object through the constructor method, and to reduce the visibility of them with PRIVATE visibility.
+# Initialisation
+Il est recommandé d'initialiser vos variables durant la construction de l'objet via la fonction `constructor` et de réduire la visibilité de celle-ci à `PRIVATE`
 
 
-`PUBLIC FUNCTION("object","constructor") { `
-
-	`MEMBER("foo", []);`
-
-	`MEMBER("foo2", 0);`
-
-	`MEMBER("foo3", "");`
-
-	`MEMBER("foo4", objnul);`
-
-`};`
+	PUBLIC FUNCTION("object","constructor") { 
+		MEMBER("foo", []);
+		MEMBER("foo2", 0);
+		MEMBER("foo3", "");
+		MEMBER("foo4", objnul);
+	};
 
 
 # STATIC VARIABLES
-You can also declare static variables by using the macro command `STATIC_VARIABLE`. Static variables are share between all objects and can be access / modify by all of them.
+Vous pouvez déclarer des variables static en utilisant la macro command `STATIC_VARIABLE`. Les variables static sont partagées entre tous les objets d'une classe , et peuvent être accédés et modifiés par eux.
 
-`PRIVATE STATIC_VARIABLE("string","foo");`
+	PRIVATE STATIC_VARIABLE("string","foo");
