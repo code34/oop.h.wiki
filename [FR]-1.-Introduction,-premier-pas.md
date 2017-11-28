@@ -13,7 +13,7 @@ Ok, vous devriez maintenant avoir maintenant un environnement prêt à l'emploi.
 
 Maintenant, nous allons créer votre première classe "OO_HELLOWORLD"
 
-1. Créer un nouveau fichier oo_helloworld.sqf qui contiendra la déclaration de votre classe.
+1. Créer un nouveau fichier `oo_helloworld.sqf` qui contiendra la déclaration de votre classe.
 2. Ajoutez cette ligne en haut pour référencer oop.h
 
 	#include "oop.h"
@@ -33,14 +33,14 @@ Example:
 
 # Première execution
 
-A moment, la classe est prêt à l'emploi et peut etre instanciée. Vous pouvez le faire en ajoutant ce code à la fin de votre fichier init.sqf
+A moment, la classe est prêt à l'emploi et peut etre instanciée. Vous pouvez le faire en ajoutant ce code à la fin de votre fichier `init.sqf`
 
 	_myobjectreference = "new" call OO_HELLOWORLD;
 
 Bien, vous pouvez maintenant essayer de lancer la mission pour vérifier que cela fonctionne, et qu'il n'y a pas de problème de syntax. Si tout a été réalisé correctement, rien ne devrait se passer. Normal, vous n'avez pas demandé à votre objet de faire quelque chose !
 
 # Evolution
-Dès maintenant, nous allons améliorer l'objet OO_HELLOWORLD pour qu'il fasse son véritable travail en affichant un message "hello world" et un peu plus :)
+Dès maintenant, nous allons améliorer l'objet `OO_HELLOWORLD` pour qu'il fasse son véritable travail en affichant un message "hello world" et un peu plus :)
 
 1. Ouvrez votre fichier `oo_helloworld.sqf`
 2. Ajoutez cette ligne entre la déclaration du nom de la classe et la fonction constructor
@@ -61,7 +61,7 @@ Dès maintenant, nous allons améliorer l'objet OO_HELLOWORLD pour qu'il fasse s
 		MEMBER("name", "John");
 	};
 
-6. Sauvegardez le fichier, et revenez dans le fichier init.sqf pour ajouter cette ligne:
+6. Sauvegardez le fichier, et revenez dans le fichier `init.sqf` pour ajouter cette ligne:
 
 	"sayHelloWorld" call _myobjectreference;
 
