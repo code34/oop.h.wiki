@@ -59,12 +59,14 @@ Dès maintenant, nous allons améliorer l'objet `OO_HELLOWORLD` pour qu'il fasse
 
 5. Pour donner une valeur à la variable "name", ajoutez cette ligne dans la fonction constructor
 
+`Example:`
+
 	PUBLIC FUNCTION("","constructor") {
 		MEMBER("name", "John");
 	};
 
 6. Sauvegardez le fichier, et revenez dans le fichier `init.sqf` pour ajouter cette ligne:
 
-	"sayHelloWorld" call _myobjectreference;
+	`"sayHelloWorld" call _myobjectreference;`
 
 7. Félicitations, vérifiez que maintenant tout fonctionne comme prévu !
