@@ -1,15 +1,12 @@
-# Class
-Constructor & Deconstructor functions in OOP have a special usage. When you call them, you do it through the class not through the instanciation of an object. It's a bit complicated to understand at the begining but you should just retain that to call them you use the class.
+# Classe
+Les fonctions `constructor` et `deconstructor` en OOP ont un usage special. Si vous les appelez, vous devez le faire à partir de la class et non à partir d'un objet. C'est un peu compliqué à comprendre pour commencer, mais vous devriez considérer ces méthodes comme statiques et utilisable avec la classe.
 
 # Constructor
-Constructor is the first function that is call at the instanciation of your object. Its role is to initialise the variable of the object. Opposite to other langage, the name of constructor in OOP is `constructor`.
+`constructor` est la première fonction qui est appelé au moment de l'instanciation de l'objet. Son rôle est d'initialiser les variables de l'objet. Contrairement aux autres langages, le nom de constructor en OOP est `constructor`
 
-To instanciate an object in OOP we call the function `new` wich is an alias of the declared function `constructor`
+Pour instancier un objet en OOP, vous devez apeller la fonction `new` qui ensuite apelle elle même la function `constructor`. La fonction `constructor` doit être déclarée avec la visibilitée `PUBLIC`
 
-Constructor function must be declare and have visibility `PUBLIC`
-
-
-`Example`
+`Exemple`
 
 		PUBLIC FUNCTION("string","constructor") {
 			MEMBER("name",_this);
@@ -17,14 +14,14 @@ Constructor function must be declare and have visibility `PUBLIC`
 		
 		_myfooobject = ["new", "Thomas"] call OO_FOO;
 
-will instanciate a `_myfooobject`, and set its `name` variable to `Thomas` and for this you use the class `OO_FOO`
+instanciera un objet `_myfooobject` de type FOO, et donnera la valeur "Thomas" à la variable name
 
 # Deconstructor
-Constructor is the last function wich is called at the destruction of the object. Its role is to clean all the object's variables. 
+`deconstructor` est la dernière function à être appelé au moment de la destruction de l'objet. Son rôle est de libérer l'ensemble des variables de l'objet.
 
-To call the deconstructor we call the function `delete` wich is an alias of the declared function `deconstructor`
+Pour appeler le `deconstructor`, on doit appeler la fonction `delete` qui appelle ensuite elle même la fonction `deconstructor`
 
-Deonstructor function must be declare and have visibility PUBLIC
+La fonction `deconstructor` doit être déclaré avec une visibilité PUBLIC
 
 `Example`
 
@@ -34,4 +31,4 @@ Deonstructor function must be declare and have visibility PUBLIC
 	
 		["delete", _myfooobject] call OO_FOO;
 
-will destroy the `_myfooobject` and erase the content of `name` variable with `nil`  and for this you use the class `OO_FOO`
+détruire l'objet ``_myfooobject` de type OO_FOO et écrasera le contenu de la variable `name` avec `nil`.
