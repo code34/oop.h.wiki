@@ -45,7 +45,7 @@ Dès maintenant, nous allons améliorer l'objet `OO_HELLOWORLD` pour qu'il fasse
 1. Ouvrez votre fichier `oo_helloworld.sqf`
 2. Ajoutez cette ligne entre la déclaration du nom de la classe et la fonction constructor
 
-	PRIVATE VARIABLE("string","name");
+	`PRIVATE VARIABLE("string","name");`
 
 3. Ajoutez cette nouvelle fonction après la fonction constructor
 
