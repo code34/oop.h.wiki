@@ -49,6 +49,8 @@ Dès maintenant, nous allons améliorer l'objet `OO_HELLOWORLD` pour qu'il fasse
 
 3. Ajoutez cette nouvelle fonction après la fonction constructor
 
+`Example:`
+
 	PUBLIC FUNCTION("","sayHelloWorld") {
 		hint format ["Hello World from %1", MEMBER("name", nil)];
 	};
