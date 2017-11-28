@@ -20,14 +20,11 @@ Maintenant, nous allons créer votre première classe "OO_HELLOWORLD"
 
 3. Déclarez après la classe minimun de cette façon:
 
-`Example:`
+Example:
 
 	CLASS("OO_HELLOWORLD")
-
 		PUBLIC FUNCTION("","constructor") {};
-
 		PUBLIC FUNCTION("","deconstructor") {};
-
 	ENDCLASS;
 
 4. Sauvegardez le fichier `oo_helloworld.sqf` et insérer cette ligne dans le fichier `init.sqf`
