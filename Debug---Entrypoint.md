@@ -6,14 +6,11 @@ DEBUG is a macro alias of`#line` keyword, wich is process by compilator. The rol
 
 Best pratice to setthe entry point should be to declare them at the begining of thefunctions,cause the count of line start where the `DEBUG` keyword is used (line 0).
 
-example:
+`example:`
 
-`PUBLIC FUNCTION("", "sayHelloWorld") {`
-
-			`DEBUG(#, "OO_FOO::sayHelloWorld")`
-
-			`hint "hello world"`
-
-`};`
+	PUBLIC FUNCTION("", "sayHelloWorld") {
+			DEBUG(#, "OO_FOO::sayHelloWorld")
+			hint "hello world"
+	};
 
 will alert you there s missing a coma at end `line 0` of `OO_FOO` object in `sayHelloWorld` function
