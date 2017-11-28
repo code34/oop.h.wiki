@@ -18,7 +18,7 @@ Here a global overview of all features that are avalaible with oop langage :)
 * Small memory footprint - all functions are static, and no code is unnecessarily duplicated.
 * Support for constructors and deconstructors.
 * Completely recursive via the MEMBER macro.
-* Allows for static variables, which are persistent to all classes of the same type.
+* Allows for static variables, which are persistent to all class of the same type.
 * Object can run in a multi thread context
 
 ## 3. Releases
