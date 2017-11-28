@@ -4,7 +4,7 @@ Déclarez votre classe en utilisant la commande suivante:
 
 	CLASS("FOO")
 
-ou "FOO" doit un string
+ou "FOO" doit être un string
 
 La déclaration doit se terminer en utilisant cette commande:
 
