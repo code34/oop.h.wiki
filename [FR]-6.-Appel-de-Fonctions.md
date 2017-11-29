@@ -1,6 +1,6 @@
-# Call a function from inside  (MEMBER)
+# Appel de fonction depuis l'intérieur de l'objet  (MEMBER)
 
-**MEMBER** keyword works as a an internal accessor; MEMBER keyword checks the encapsulation standard: Is there an existing function with the right name, and parameter type according to the class declaration.
+Le mot clef **MEMBER** fonctionne comme un accesseur interne. Le mot clef **MEMBER** vérifie les principes d'encapsulation standard. Est-ce qu'une fonction existe avec le même nom, est ce que le type de paramètre est respecté conformément à la déclaration de la classe.
 
 you can call a foo function waiting for a string as parameter, this way:
 
