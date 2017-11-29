@@ -1,14 +1,16 @@
 # Paramétrer une valeur de variable à l'intérieur de l'objet (MEMBER)
-**MEMBER** keyword works as an internal accessor; MEMBER checks the encapsulation standard: is there a an existing object variable with the right name, and right type according to the instanciation of this class..
+Le mot clef **MEMBER** fonctionne comme un accesseur; MEMBER répond au principe standard d'encapsulation des donnnées. Il vérifie si une variable existe avec le même nom, et le bon type conformément à la déclaration de classe.
 
-You can set a variable encapsulate by the object through the keyword MEMBER
+Vous pouvez définir la valeur d'une variable via l'utilisation du mot clef MEMBER
 
 	private _foo = "foo";
 	MEMBER("foo", _foo);
 
-or directly 
+ou directement
 
 	MEMBER("foo", "foo");
+
+
 
 There is some limitation relative to the translation of macro example with array, you can not use directly an array containing **coma** like this
 
