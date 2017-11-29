@@ -36,12 +36,11 @@ De la même façon, vous pouvez également utiliser les tableaux de cette façon
 	{ } foreach MEMBER("foo", nil);
 
 # Récupérer la valeur d'une variable depuis l'objet
-Vous pouvez récupérer 
-You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
+Vous pouvez récupérer une variable encapsulée dans l'objet via le mot clef `MEMBER` avec nil 
 
 	private _yourvariable = MEMBER("foo", nil);
 
-# Get a PRIVATE variable from outside
-You can set a special accessor to get a PRIVATE variable from outside of your object, using the `FUNC_GETVAR` macro.
+# Récupérer la valeur d'une variable depuis l'extérieur
+Vous pouvez récupérer la valeur d'une variable privée en utilisant une fonction publique en utilisant la macro `FUNC_GETVAR`.
 
 	PUBLIC FUNCTION("","getMyVariable") FUNC_GETVAR ("getMyVariable");
