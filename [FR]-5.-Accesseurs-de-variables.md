@@ -10,34 +10,33 @@ ou directement
 
 	MEMBER("foo", "foo");
 
-
-
-There is some limitation relative to the translation of macro example with array, you can not use directly an array containing **coma** like this
+Il existe certaines limitations lié au fonctionnement du préprocessor avec les array. Vous ne pouvez pas utiliser directement un array contenant des virgules comme :
 
 	MEMBER("foo", ["value1"`**,**` "value2"]);
 
-you will have to use a temp array:
+Pour cela, vous devrez utiliser un tableau temporaire:
 
 	private _array = ["value1", "value2"];
 	MEMBER("foo", _array);
 
-but this setter works fine:
+Par contre, l'initialiser comme cela fonctionne:
 
 	MEMBER("foo", []);
 
-In other try you can not define a variable value like this : 
+De la même façon, vous ne pouvez pas paramétrer une variable de cette façon:
 
 	MEMBER("foo", nil) = foo;
 
-But this kind of syntax works nice with array:
+Mais vous pouvez utiliser les tableaux de cette façon:
 
 	MEMBER("foo", nil) pushback "foo";
 
-In the same way, you can use a foreach:
+De la même façon, vous pouvez également utiliser les tableaux de cette façon:
 
 	{ } foreach MEMBER("foo", nil);
 
-# Get a variable from internal
+# Récupérer la valeur d'une variable depuis l'objet
+Vous pouvez récupérer 
 You can get a variable encapsulate by the object through the keyword MEMBER with usage of nil
 
 	private _yourvariable = MEMBER("foo", nil);
