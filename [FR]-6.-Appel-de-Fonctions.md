@@ -1,25 +1,25 @@
 # Appel de fonction depuis l'intérieur de l'objet  (MEMBER)
 
-Le mot clef **MEMBER** fonctionne comme un accesseur interne. Le mot clef **MEMBER** vérifie les principes d'encapsulation standard. Est-ce qu'une fonction existe avec le même nom, est ce que le type de paramètre est respecté conformément à la déclaration de la classe.
+Le mot clef **MEMBER** fonctionne comme un accesseur interne. Le mot clef **MEMBER** vérifie les principes d'encapsulation standard. Est-ce qu'une fonction existe avec le même nom? Est ce que le type de paramètre est respecté conformément à la déclaration de la classe?
 
-you can call a foo function waiting for a string as parameter, this way:
+Vous pouvez appeler une fonction qui nécessite un paramtre de type `string` de cette façon:
 
 	MEMBER("foo", "parameter");
 
-The parameter type (string, array, scalar, any) transmit to MEMBER is very important cause several functions can be declare with the same name but differents type of parameters. Depending the type, MEMBER will call this function instead another with the same name.
+Les types de paramères (string, array, scalar, any) transmit à la fonction `MEMBER` est très important car plusieurs fonctions portant le même nom peuvent être déclarés, et la différenciation se fera en fonction du type de paramètres. 
 
-# Call a PUBLIC function from outside
+# Appeler une fonction depuis l'extérieur de l'objet
 
-You can call a function from outside when this function is declare as PUBLIC. You can use the reference variable of your object (return by constructor). 
+Vous pouvez appeler une fonction depuis l'extérieur de l'objet si la fonction est déclarée en visibilité `PUBLIC`. Il faut alors utiliser la référence de l'objet retournée par le constructor.
 
-Example with the object `foo` and its function `sayHelloWorld`
+Exemple avec l'objet `foo` et sa fonction `sayHelloWorld`
 
 	_result = "sayHelloWorld" call _foo;
 
-Example with the object `foo` and its function `sayHelloWorld`, and a **string parameter**
+Exemple avec l'objet `foo` et sa fonction `sayHelloWorld`, et un paramètre de type string
 
 	_result = ["sayHelloWorld", ""] call _foo;
 
-Example with the object `foo` and its function `sayHelloWorld`, and an **array parameter**
+Exemple avec l'objet `foo` et sa fonction `sayHelloWorld`, et un paramètre de type array
 
 	_result = ["sayHelloWorld", []] call _foo;
