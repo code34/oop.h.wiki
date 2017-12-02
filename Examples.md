@@ -1,3 +1,7 @@
+The simple class below will be compiled into fully-functional SQF code:
+
+	Example:
+
 	#include "oop.h"
 	
 	CLASS("PlayerInfo")
