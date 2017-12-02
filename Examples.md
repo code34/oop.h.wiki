@@ -29,6 +29,8 @@ The simple class below will be compiled into fully-functional SQF code:
 		};
 	ENDCLASS;
 
+External code:
+
 	_playerInfo = ["new", player1] call PlayerInfo;
 	_currentUnit = "getUnit" call _playerInfo;
 	["setUnit", player2] call _playerInfo;
