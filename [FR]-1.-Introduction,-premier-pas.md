@@ -37,11 +37,11 @@ Example:
 
 A moment, la classe est prêt à l'emploi et peut etre instanciée. Vous pouvez le faire en ajoutant ce code à la fin de votre fichier `init.sqf`
 
-	`_myobjectreference = "new" call OO_HELLOWORLD;`
+	_myobjectreference = "new" call OO_HELLOWORLD;
 
 ou
 
-	`_myobjectreference = NEW(OO_HELLOWORLD,nil);`
+	_myobjectreference = NEW(OO_HELLOWORLD,nil);
 
 Bien, vous pouvez maintenant essayer de lancer la mission pour vérifier que cela fonctionne, et qu'il n'y a pas de problème de syntax. Si tout a été réalisé correctement, rien ne devrait se passer. Normal, vous n'avez pas demandé à votre objet de faire quelque chose !
 
