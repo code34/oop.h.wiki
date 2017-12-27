@@ -61,3 +61,18 @@ Il est recommandé d'initialiser vos variables durant la construction de l'objet
 Vous pouvez déclarer des variables static en utilisant la macro command `STATIC_VARIABLE`. Les variables static sont partagées entre tous les objets d'une classe , et peuvent être accédés et modifiés par eux.
 
 	PRIVATE STATIC_VARIABLE("string","foo");
+
+# STATIC VARIABLES
+You can also declare static variables by using the macro command `STATIC_VARIABLE`. Static variables are share between all objects and can be access / modify by all of them.
+
+	PRIVATE STATIC_VARIABLE("string","foo");
+
+# UI VARIABLES
+Vous pouvez également déclarer vos variables UI en utilisant cette macro réservée pour les controles UI
+
+	PRIVATE UI_VARIABLE ("control","foo");
+
+# UI STATIC VARIABLES
+Vous pouvez également déclarer vos variables statiques UI en utilisant cette macro réservée pour les controles UI statiques
+
+	PRIVATE STATIC_UI_VARIABLE ("control","foo");
