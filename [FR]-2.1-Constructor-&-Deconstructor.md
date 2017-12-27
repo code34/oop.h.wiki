@@ -39,4 +39,4 @@ ou
 
 		DELETE(_myfooobject);
 
-détruire l'objet ``_myfooobject` de type OO_FOO et écrasera le contenu de la variable `name` avec `nil`.
+va détruire l'objet `_myfooobject` de type OO_FOO et écrasera le contenu de la variable `name` avec `nil`.
