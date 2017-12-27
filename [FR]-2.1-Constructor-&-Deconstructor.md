@@ -14,6 +14,10 @@ Pour instancier un objet en OOP, vous devez apeller la fonction `new` qui ensuit
 		
 		_myfooobject = ["new", "Thomas"] call OO_FOO;
 
+ou
+
+		_myfooobject = NEW("Thomas",OO_FOO);
+
 instanciera un objet `_myfooobject` de type FOO, et donnera la valeur `Thomas` à la variable `name`.
 
 # Deconstructor
@@ -30,5 +34,9 @@ La fonction `deconstructor` doit être déclaré avec une visibilité PUBLIC
 		};
 	
 		["delete", _myfooobject] call OO_FOO;
+
+ou
+
+		DELETE(_myfooobject);
 
 détruire l'objet ``_myfooobject` de type OO_FOO et écrasera le contenu de la variable `name` avec `nil`.
