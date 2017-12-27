@@ -4,8 +4,12 @@ Cette page décrit les pré requis pour créer votre première classe.
 
 1. Premièrement, créer une nouvelle mission éditable dans votre répertoire mpmissions (par exemple test.altis)
 2. Votre répertoire doit déjà contenir un fichier mission.sqm
-3. Créer un fichier `init.sqf`
-4. Télécharger la dernière version du fichier oop.h sur git, et copiez le dans le répertoire.
+3. Télécharger la dernière version du fichier oop.h sur git, et copiez le dans le répertoire.
+4. Créer un fichier `init.sqf`
+5. Ajoutez cette ligne en haut pour référencer oop.h
+
+	#include "oop.h"
+
 
 Ok, vous devriez maintenant avoir maintenant un environnement prêt à l'emploi.
 
