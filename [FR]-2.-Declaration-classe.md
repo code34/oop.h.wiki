@@ -29,9 +29,17 @@ Exemple d'instanciation avec plusieurs types de paramètres:
 
 	_object = ["new", _PARAMETERS_] call FOO;
 
+ou
+
+	_object = (NEW,_PARAMETERS_);
+
 Exemple d'instanciation sans paramètres
 
 	_object = "new" call FOO;
+
+ou
+
+	_object = NEW(FOO,nil);
 
 # Destruction d'un objet
 
@@ -40,6 +48,10 @@ Pour détruire un objet, vous avez à appeler la méthode `deconstructor` de la 
 Exemple du deconstructor avec FOO
 
 	["delete", _object] call FOO;
+
+ou
+
+	DELETE(_object);
 
 # Structure minimale de classe
 
