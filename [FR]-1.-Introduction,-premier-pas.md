@@ -7,8 +7,7 @@ Cette page décrit les pré requis pour créer votre première classe.
 3. Télécharger la dernière version du fichier oop.h sur git, et copiez le dans le répertoire.
 4. Créer un fichier `init.sqf`
 5. Ajoutez cette ligne en haut pour référencer oop.h
-
-	#include "oop.h"
+`#include "oop.h"`
 
 
 Ok, vous devriez maintenant avoir maintenant un environnement prêt à l'emploi.
