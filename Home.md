@@ -22,7 +22,7 @@ Here a global overview of all features that are avalaible with oop language :)
 * Object can run in a multi thread context
 
 ## 3. Releases
-* Last versions was released by Code34 - nicolas_boiteux@yahoo.fr & Minipopov
+* Last versions were released by Code34 - nicolas_boiteux@yahoo.fr & Minipopov
 * Original version was released in nov 2013 by Naught under GPL 3.0 - dylanplecki@gmail.com
 
 
